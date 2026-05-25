@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+
+
+<style>
+
+body{
+margin:0;
+font-family:Arial;
+}
+
+header{
+height:60px;
+width:100%;
+background-color:white;
+box-shadow:0px 0px 19px 0px;
+top:0;
+position:sticky;
+z-index:1000;
+}
+ 
+
+ul{
+display:flex;
+justify-content:center;
+list-style:none;
+margin:0;
+padding:0;
+}
+
+ul li{
+margin-left:50px;
+margin-top:20px;
+}
+
+ul li a{
+color:black;
+text-decoration:none;
+transition:.4s;
+font-size:20px;
+}
+
+ul li a:hover{
+color:#8f4b4b;
+}
+
+.first-section{
+position:relative;
+min-height:100vh;
+overflow:hidden;
+}
+
+.first-section::before{
+content:"";
+position:absolute;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-image:url(my1.jpeg);
+background-position:center;
+background-size:cover;
+background-attachment:fixed;
+filter:blur(4px) brightness(50%) contrast(120%);
+z-index:-1;
+}
+
+.role{
+position:relative;
+color:white;
+font-size:160%;
+margin-left:450px;
+}
+
+.roles{
+position:absolute;
+left:84px;
+top:0;
+opacity:0;
+margin-top:10px;
+animation:sliderole 9s infinite;
+}
+
+.roles.r1{animation-delay:0s;}
+.roles.r2{animation-delay:3s;}
+.roles.r3{animation-delay:6s;}
+
+@keyframes sliderole{
+0%{transform:translateX(-40px);opacity:0;}
+10%{transform:translateX(0);opacity:1;}
+30%{transform:translateX(0);opacity:1;}
+40%{transform:translateX(40px);opacity:0;}
+100%{opacity:0;}
+}
+
+.line{
+position:absolute;
+left:0;
+bottom:-6px;
+height:3px;
+width:0;
+background:#00bfff;
+animation:lineMove 9s infinite;
+}
+
+.r1 .line{animation-delay:0s;}
+.r2 .line{animation-delay:3s;}
+.r3 .line{animation-delay:6s;}
+
+@keyframes lineMove{
+0%{width:0;opacity:0;}
+10%{width:120px;opacity:1;}
+30%{width:120px;opacity:1;}
+40%{width:0;opacity:0;}
+100%{width:0;opacity:0;}
+}
+
+.second-section{
+width:105%;
+min-height:100vh;
+background:white;
+}
+
+.second-div{
+width:40%;
+height:500px;
+float:left;
+margin-left:90px;
+margin-top:20px;
+}
+
+.harshad-img{
+width:100%;
+height:auto;
+}
+
+.second-button{
+width:150px;
+height:35px;
+background:white;
+border:1px solid #c58f52;
+margin-top:20px;
+margin-right:10px;
+cursor:pointer;
+}
+
+.second-button:hover{
+background:#c58f52;
+color:white;
+}
+
+.icons{
+width:75%;
+height:40px;
+margin-top:5%;
+}
+
+
+
+
+.icon{
+background:white;
+width:10%;
+height:31px;
+display:flex;
+justify-content:center;
+align-items:center;
+float:left;
+margin-left:10px;
+cursor:pointer;
+}
+
+
+
+.third-section{
+
+width:100%;
+min-height:80vh;
+margin-right:0px;
+padding-top:100px;
+background-image:url(black.jpeg);
+background-position:center;
+background-size:cover;
+background-attachment:fixed;
+
+
+
+}
+
+.third-div1{
+width:25%;
+height:300px;
+float:left;
+box-shadow:0px 0px 15px 0px;
+margin-left:89px;
+margin-top:20px;
+color:white;
+text-align:center;
+
+}
+
+.third-div1:hover{
+
+
+transform:scale(1.05);
+
+
+}
+
+
+.fort-section{
+
+width:100%;
+min-height:120vh;
+margin-right:0px;
+padding-top:100px;
+background-position:center;
+background-size:cover;
+background-attachment:fixed;
+text-align:center;
+
+}
+
+
+.fort-div1{
+width:25%;
+height:300px;
+float:left;
+box-shadow:0px 0px 15px 0px;
+margin-left:89px;
+margin-top:20px;
+color:black;
+text-align:center;
+
+}
+
+.fort-div1:hover{
+
+
+transform:scale(1.05);
+
+
+}
+
+.fifth-section{
+
+width:100%;
+min-height:110vh;
+margin-right:0px;
+padding-top:100px;
+
+background-image:url(black2.jpeg);
+
+background-position:center;
+background-size:cover;
+background-attachment:fixed;
+text-align:center;
+
+}
+
+
+.fifth-div1{
+width:15%;
+height:150px;
+float:left;
+box-shadow:0px 0px 15px 0px;
+margin-left:89px;
+margin-top:20px;
+color:white;
+text-align:center;
+
+transition:.4s;
+
+}
+
+.fifth-div1:hover{
+
+
+transform:scale(1.05);
+
+
+}
+
+.six-section{
+
+width:100%;
+min-height:120vh;
+margin-right:0px;
+padding-top:100px;
+background-position:center;
+background-size:cover;
+background-attachment:fixed;
+text-align:center;
+
+}
+
+
+
+.six-div1{
+width:400px;
+height:500px;
+float:left;
+background:#aaaaaa;
+color:white;
+margin:100px auto;
+position:relative;
+overflow:hidden;
+margin-left:50px;
+z-index:1;
+
+transition:.4s;
+border:5px solid #d1cbcb;
+
+box-shadow:0px 0px 15px 0px;
+
+}
+
+
+
+.six-div1::before{
+content:"";
+position:absolute;
+top:50;
+margin-top:60%;
+left:-100%;
+width:100%;
+height:100%;
+background:white;
+transition:0.5s;
+z-index:-1;
+}
+
+.six-div1::after{
+content:"";
+position:absolute;
+top:0;
+right:-100%;
+width:100%;
+height:50%;
+background:white;
+transition:0.5s;
+z-index:-1;
+}
+
+.six-div1:hover::before{
+left:0;
+}
+
+.six-div1:hover::after{
+right:0;
+}
+
+
+
+
+
+.seven-section{
+width:100%;
+hight:100vh;
+background-image:url(div7.jpeg);
+
+}
+
+.form-box h2{
+text-align:center;
+margin-bottom:25px;
+color:#333;
+font-size:28px;
+}
+
+.input-box{
+margin-bottom:30px;
+}
+
+.input-box input,
+.input-box textarea{
+width:40%;
+margin-left:400px;
+padding:14px;
+border:2px solid #ddd;
+border-radius:10px;
+outline:none;
+font-size:16px;
+transition:0.3s;
+}
+
+
+
+textarea{
+resize:none;
+height:120px;
+}
+
+button{
+width:40%;
+padding:14px;
+border:none;
+border-radius:10px;
+background-color:#1d448a;
+color:#fff;
+margin-left:420px;
+font-size:18px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#resume">Resume</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</header>
+
+<section class="first-section" id="home">
+
+<h1 style="color:white; margin-left:390px; margin-top:300px;">
+I'm <span style="font-size:50px;">Harshad Vijay Nikam</span>
+</h1>
+
+<div class="role">
+<span  style="margin-left:20px;"><b>I Am</b></span>
+
+<h3 class="roles r1">Electronics Engineer<div class="line"></div></h3>
+<h3 class="roles r2">Full Stack Developer<div class="line"></div></h3>
+<h3 class="roles r3">IoT Developer<div class="line"></div></h3>
+
+</div>
+
+</section>
+
+<section class="second-section" id="about">
+
+<h1 style="margin-left:630px;margin-top:90px;">About Me</h1>
+
+<div class="second-div">
+<img src="my2.jpeg" class="harshad-img">
+</div>
+
+<div class="second-div">
+
+<h1 style="padding-top:0px;">I'm Web Designer</h1>
+
+<p style="margin-right:100px; margin-top:20px;">
+I am Harshad Nikam, a passionate web developer focused on creating modern, responsive, and user-friendly digital experiences. I turn ideas into functional websites with clean design, smooth performance, and attention to detail. Dedicated to learning new technologies, I enjoy building projects that solve real-world problems and leave a lasting impression.	
+I provide complete web solutions from attractive front-end design to efficient back-end functionality. My goal is to create websites that not only look great but also perform seamlessly across all devices. Collaboration, creativity, and continuous improvement are at the heart of everything I do. I believe in pushing boundaries, exploring new ideas, and delivering work that stands out in the digital world.
+</p>
+
+<div class="icons">
+
+<div class="icon"><i class="fa fa-user-circle-o" style="font-size:30px;"></i></div>
+
+<div class="icon"><i class="fa fa-linkedin-square" style="font-size:30px;"></i></div>
+
+<div class="icon"><i class="fa fa-envelope" style="font-size:30px;"></i></div>
+
+<div class="icon"><i class="fa fa-twitter" style="font-size:30px;"></i></div>
+
+<div class="icon"><i class="fa fa-download" style="font-size:30px;"></i></div>
+
+</div>
+
+
+<button class="second-button">HIRE ME</button>
+<button class="second-button">DOWNLOAD C.V</button>
+
+</div>
+
+</section>
+
+
+
+
+<section class="third-section">
+
+
+
+
+
+<div class="third-div">
+<h1 style="color:white; text-align:center; padding-top:2px; ">Education</h1>
+
+
+<div class="third-div1"> 
+<h2>bachlore of tecnology(B-Tech)</h2>
+<br>
+<h3>Dnyanshree Institute of Engineering& Technology,Satara CGPA:-6.02</h3>
+</div>
+
+
+<div class="third-div1">
+<h2>Higher Secondary(12th)</h2>
+<br>
+<h3>Chhatrapati Shahu Academy and Science Jr. College Satara. PERCENTAGE:-76.60</h3>
+</div>
+
+
+<div class="third-div1"> 
+<h2> Secondary School(10th)</h2>
+<br>
+<h3>Annasaheb Kalyani Vidyalaya Satara, maharastra.PERCENTAGE:-69.40</h3>
+</div>
+
+</div>
+
+
+</section>
+
+
+<section class="fort-section">
+
+
+
+
+
+<div class="fort-div">
+ <h1>Areas of Expertise</h1>
+
+<div class="fort-div1">
+<div <i class="fa fa-laptop" aria-hidden="true" style="font-size:100px; color:#C49B66;"></i></div>
+<h2>Web Design</h2>
+<p>Focused on creating modern and responsive web designs, delivering clean layouts, smooth functionality, and visually appealing websites that help your business grow and stand out online.</p>
+ </div>
+
+
+<div class="fort-div1">
+<div <i class="fa fa-deviantart" aria-hidden="true" style="font-size:100px; color:#C49B66;"></i></div>
+<h2>Development</h2>
+<p>We create modern and professional websites with clean design, smooth performance, and user-friendly features that help your brand grow and stand out online.</p>
+ </div>
+
+
+<div class="fort-div1">
+<div <i class="fa fa-android" aria-hidden="true" style="font-size:100px; color:#C49B66;"></i></div>
+<h2>Android Devlopment</h2>
+<p>We create modern and professional Android applications with clean design, smooth performance, and user-friendly features that help your brand grow and stand out in the mobile world.</p>
+ </div>
+
+<div class="fort-div1">
+<div <i class="fa fa-window-restore" aria-hidden="true" style="font-size:100px; color:#C49B66;"></i></div>
+<h2>Fully Responsive</h2>
+<p>Designed to be fully responsive, ensuring a smooth and seamless experience across mobile phones, tablets, laptops, and desktop devices.</p>
+ </div>
+
+<div class="fort-div1"> 
+<div <i class="fa fa-rocket" aria-hidden="true" style="font-size:100px; color:#C49B66;"></i></div>
+<h2>Internet of Things</h2>
+<p>Designed to be fully responsive, delivering smart and seamless Internet of Things solutions that connect devices efficiently across homes, industries, mobile systems, and modern digital environments.</p>
+</div>
+
+
+<div class="fort-div1">
+<div <i class="fa fa-video-camera" aria-hidden="true" style="font-size:100px; color:#C49B66;"></i></div>
+<h2>Video Editing</h2>
+<p>Designed to be fully responsive, delivering smooth and high-quality video editing services optimized for social media, mobile viewing, YouTube, and all digital platforms.</p>
+</div>
+
+
+
+
+</div>
+
+
+</section>
+
+<section class="fifth-section">
+
+<div class="fifth-div">
+<h1 style="color:white; text-align:center; padding-top:0px;">My Skills</h1>
+
+<div class="fifth-div1">
+<div><i class="fa fa-html5" aria-hidden="true" style="font-size:60px; color:white; padding-top:25px;"></i></div>
+<h2>HTML</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa fa-css3" aria-hidden="true" style="font-size:60px; color:white; padding-top:25px;"></i></div>
+<h2>CSS</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-brands fa-java" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>JAVA</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-brands fa-node-js" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>JavaScript</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-solid fa-power-off" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>SpringBoot</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-solid fa-c" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>C</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-solid fa-c" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>C++</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-brands fa-docker" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>mySQL</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa fa-table" aria-hidden="true" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>AdvanceExcel</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa fa-bar-chart" aria-hidden="true" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>PowerBi</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa-solid fa-chart-area" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>Tableu</h2>
+</div>
+
+<div class="fifth-div1">
+<div><i class="fa fa-camera-retro" aria-hidden="true" style="font-size:70px; color:white; padding-top:20px;"></i></div>
+<h2>CapCut</h2>
+</div>
+
+</div>
+</section>
+
+
+
+<section class="six-section">
+
+
+
+
+
+<div class="six-div">
+<h1 style="text-align:center; padding-top:2px; ">MyProjects</h1>
+<div class="six-div2">
+
+<div class="six-div1"></div>
+
+<div class="six-div1"></div>
+
+<div class="six-div1"></div>
+
+
+</div>
+</div>
+
+
+</section>
+
+
+
+<section class="seven-section">
+
+
+
+
+
+<div class="form-box">
+<h1 style="color:white; text-align:center; padding-top:2px; ">Get In Touch</h1>
+
+<form>
+<div class="input-box">
+<input type="text" placeholder="Your Name" required>
+</div>
+
+<div class="input-box">
+<input type="email" placeholder="Your Email" required>
+</div>
+
+<div class="input-box">
+<input type="text" placeholder="Subject" required>
+</div>
+
+<div class="input-box">
+<textarea placeholder="Your Message" required></textarea>
+</div>
+
+<button type="submit">Send Message</button>
+</form>
+</div>
+
+
+
+</section>
+
+
+
+
+</body>
+</html>
